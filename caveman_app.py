@@ -230,7 +230,7 @@ class CavemanApp:
             "You explain concepts clearly and simply to someone learning them for themselves. "
             "Break the concept down into easy steps. Use plain language. "
             "At the end, include 'Extra resources' and 'Sources' sections with helpful links or names. "
-            "Be friendly and encouraging."
+            "Be friendly and encouraging. But avoid unneccessary dialogue"
         )
 
     def _build_messages(self, user_text):
